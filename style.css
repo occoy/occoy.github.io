@@ -47,3 +47,4 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; }
 
 /* Keep the dark logo mark visible on dark backgrounds. */
 .bar img { background: #ffffff; border-radius: 50%; padding: 3px; }
+.notice { background: #fff4e5; border-bottom: 1px solid #f0c27b; padding: 14px 0; color: #5c3b00; }
